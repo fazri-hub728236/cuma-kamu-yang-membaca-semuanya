@@ -1,0 +1,29 @@
+Vertical 9:16 video, 1080x1920, 30 fps, 28.8 seconds (Audio Final 1:56.2-2:25.0).
+
+Style: same look as scenes 1-10 and the previous "Peluk Pelan" video: minimalist flat 2D vector animation, deep navy and midnight blue palette with soft rose-pink accents, soft glow lighting, clean simple shapes. BUSY and lively: many moving elements at once, layered depth, gentle motion everywhere, while the main character always stays clearly readable. The mood moves from bittersweet to warm and hopeful, ending at sunrise.
+
+Character: the same main character (round head, thin limbs, soft glowing white body, simple closed-eye expression, small rose-pink heart with no cracks).
+Younger self: the child-sized version from scene 10.
+Future self: a slightly taller, calm version of the main character with the same design, a soft smile, and a fully bright rose-pink heart.
+
+Layout: large captions will be added later at the TOP of the frame (text block centered around y = 470, roughly y 260-680). Keep that top area calmer and darker (no bright lights, no faces, fewer pages there) so big white text stays readable. Never place the character's face or heart in that area.
+
+Continuity: starts from the last frame of scene 10: the main character kneeling and hugging the younger self in the park, fireflies around them.
+
+Scene, in beats:
+- 0.0-2.9s: the main character stands up and holds the younger self's hand. Around them, the park turns into a time-lapse: crowds stream past in fast light trails, day and night flicker, leaves fall and grow back. The two of them stay still and sharp in the center.
+- 2.9-6.6s: the two start walking together. As they walk, the background flips like book pages through earlier moments: the parents' warm room, the schoolyard, the night market, the bathroom mirror, the tower of pages. In every page, the main character is there, walking hand in hand with the younger self.
+- 6.6-9.0s: they arrive at the giant glowing book. It opens to many blank, softly glowing pages, which unfold forward into a long path of pages leading toward the horizon.
+- 9.0-15.2s: at the end of the path, near the horizon where the sky starts to turn soft pink and peach, the future self is waiting and waves. Around the future self is a warm, busy future: a small house with plants on the windowsill, the pale-yellow friend and other friendly figures laughing, a bicycle, a cat, kites in the sky.
+- 15.2-21.7s: the main character and the younger self walk forward along the path. With every step, small flowers and sprouts bloom from the pages under their feet, and a small sapling beside the path grows into a flowering tree. Paper cranes and birds fly alongside them. The sky brightens into dawn.
+- 21.7-23.9s: they reach the future self. The future self opens their arms and wraps both the main character and the younger self in one slow, gentle hug: past, present and future together. All three hearts glow brightly.
+- 23.9-26.1s: a slow pull-back to a wide shot of the three of them hugging on the glowing path at sunrise, with pages turning into birds and flying up into the sky.
+- 26.1-28.8s: the whole image slowly fades to black.
+
+Transitions: one continuous journey, no hard cuts (the page flips are part of the motion).
+
+Camera: medium shot, tracking alongside the walk, a slow push toward the future self, a close shot of the hug, then a long slow pull-back to the wide sunrise shot.
+
+Audio: very quiet, barely audible ambience (time-lapse whoosh, then soft morning birds and wind). No speech, no music, no sound effects.
+
+No on-screen text, no subtitles, no logos.

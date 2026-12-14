@@ -1,0 +1,112 @@
+FINAL RENDER: "Cuma Kamu yang Membaca Semuanya" (Peluk Pelan, video 2). Do these steps in order, efficiently.
+
+0) RENDER SCENE 11 FIRST
+Render scene 11 (the closing scene, 28.8 s, from the scene 11 prompt I sent before). Make a small preview (540x960, a few frames) first; render at full size only once.
+
+1) JOIN SCENES
+Join scenes 1-11 in order into one vertical video, 1080x1920, 30 fps, total length exactly 145.0 seconds.
+Each scene must start at this time on the Audio Final timeline:
+- Scene 1: 0.0s
+- Scene 2: 8.6s
+- Scene 3: 21.4s
+- Scene 4: 28.2s
+- Scene 5: 36.0s
+- Scene 6: 44.2s
+- Scene 7: 60.0s
+- Scene 8: 67.5s
+- Scene 9: 82.4s
+- Scene 10: 104.5s
+- Scene 11: 116.2s
+If a scene is shorter or longer than its slot, hold or trim its last frame so the next scene starts exactly on time. Do not re-render scenes 1-10.
+
+2) AUDIO
+Main audio, starting at 0.0s:
+C:\Users\NAMA-USER\Videos\Konten Self Healing\02 Cuma Kamu yang Membaca Semuanya\Audio Final.wav
+Put the scenes' own ambience underneath, very quiet (about -32 LUFS), as one continuous track with no dips at the joins. Do not change the loudness of Audio Final.
+
+3) LARGE CAPTIONS (burn into the video)
+Style:
+- Font: Nunito ExtraBold (fallback: Poppins Bold or any bold rounded sans-serif), 78 px, centered, max width 940 px, max 2 lines, line height 1.2.
+- Color: white. The "highlight" words of each line are rose pink #FF8FB1.
+- Readability over the busy animation: a strong soft dark navy shadow behind each letter (blur about 12 px, 80% opacity), plus a soft feathered dark navy band behind the text area (about 35% opacity) that fades in and out with the text.
+- Position: text block centered around y = 470 (inside roughly y 260-680). Never cover the character's face or heart; if a frame has the character's face in that area, move the text up a little, not down.
+- Animation: fade in 0.2 s with a slight 12 px upward move, fade out 0.15 s. No label boxes, no emojis.
+
+Timings (seconds on the final video):
+01. 1.40-3.66 | Pernah sadar nggak… | highlight: sadar
+02. 3.66-5.78 | nggak ada satu orang pun | highlight: satu orang pun
+03. 5.78-8.86 | yang benar-benar melihat seluruh hidupmu? | highlight: seluruh hidupmu?
+04. 8.86-11.02 | Setiap orang cuma memegang
+05. 11.02-13.60 | satu halaman dari ceritamu. | highlight: satu halaman
+06. 13.60-15.40 | Orang tuamu kenal kamu
+07. 15.40-17.32 | sejak tangisan pertama, | highlight: tangisan pertama
+08. 17.32-18.94 | tapi mereka nggak selalu ada
+09. 18.94-21.68 | di malam-malam kamu bertahan sendirian. | highlight: bertahan sendirian
+10. 21.68-24.90 | Teman sekolahmu kenal kamu yang dulu, | highlight: kamu yang dulu
+11. 24.90-26.64 | dan mungkin nggak akan pernah
+12. 26.64-28.44 | kenal kamu yang sekarang. | highlight: kamu yang sekarang
+13. 28.44-30.63 | Orang yang pernah kamu cintai
+14. 30.63-32.72 | cuma singgah di beberapa bab, | highlight: singgah
+15. 32.72-36.14 | lalu pergi sebelum ceritanya selesai. | highlight: pergi
+16. 36.14-38.09 | Dan orang yang nanti datang
+17. 38.09-40.44 | cuma akan kenal kamu yang sudah kuat, | highlight: sudah kuat
+18. 40.44-42.26 | tanpa tahu berapa kali kamu
+19. 42.26-44.54 | hampir runtuh untuk sampai di sana. | highlight: hampir runtuh
+20. 44.54-45.44 | Nggak ada yang lihat
+21. 45.44-47.73 | kamu menangis tanpa suara, | highlight: menangis tanpa suara
+22. 47.73-49.76 | supaya nggak ada yang dengar.
+23. 49.76-51.24 | Nggak ada yang lihat kamu cuci muka, | highlight: cuci muka
+24. 51.24-53.62 | lalu tersenyum lagi | highlight: tersenyum lagi
+25. 53.62-55.32 | seolah nggak terjadi apa-apa.
+26. 55.32-57.42 | Nggak ada yang tahu seberat apa | highlight: seberat apa
+27. 57.42-60.04 | kamu memaksa diri bangun pagi tadi. | highlight: memaksa diri
+28. 60.04-61.22 | Cuma kamu. | highlight: Cuma kamu.
+29. 61.22-64.08 | Cuma kamu yang membaca semua halamannya, | highlight: semua halamannya
+30. 64.08-67.78 | dari awal sampai hari ini.
+31. 67.78-71.05 | Tapi justru karena itu… | highlight: justru
+32. 71.05-72.99 | cuma kamu juga yang tahu
+33. 72.99-75.31 | seberapa jauh kamu sudah berjalan. | highlight: seberapa jauh
+34. 75.31-76.82 | Semua hari yang kamu kira
+35. 76.82-79.56 | nggak akan bisa kamu lewati… | highlight: nggak akan bisa
+36. 79.56-82.66 | ternyata kamu lewati juga. | highlight: kamu lewati juga.
+37. 82.66-84.94 | Dalam psikologi, ada yang namanya
+38. 84.94-86.32 | self-compassion: | highlight: self-compassion
+39. 86.32-87.44 | memperlakukan diri sendiri
+40. 87.44-89.40 | seperti kamu memperlakukan sahabat | highlight: sahabat
+41. 89.40-90.72 | yang sedang terluka.
+42. 90.72-92.94 | Kamu nggak akan bilang ke sahabatmu,
+43. 92.94-94.34 | "Kamu payah." | highlight: "Kamu payah."
+44. 94.34-95.92 | Kamu akan bilang,
+45. 95.92-99.08 | "Nggak apa-apa, pelan-pelan aja." | highlight: pelan-pelan aja.
+46. 99.08-101.78 | Jadi kenapa kalimat yang kejam itu | highlight: kalimat yang kejam
+47. 101.78-104.84 | justru kamu simpan untuk dirimu sendiri? | highlight: dirimu sendiri?
+48. 104.84-108.08 | Malam ini, coba satu hal kecil. | highlight: satu hal kecil.
+49. 108.08-109.88 | Taruh tanganmu di dada, | highlight: di dada
+50. 109.88-111.34 | tarik napas pelan, | highlight: tarik napas pelan
+51. 111.34-114.32 | dan bilang: "Aku masih di sini. | highlight: Aku masih di sini.
+52. 114.32-116.48 | Aku nggak akan ninggalin kamu." | highlight: nggak akan ninggalin kamu.
+53. 116.48-119.04 | Orang-orang akan datang dan pergi. | highlight: datang dan pergi.
+54. 119.04-121.24 | Tapi kamu… menemani dirimu
+55. 121.24-122.86 | di setiap halaman. | highlight: di setiap halaman.
+56. 122.86-124.00 | Dan masih banyak halaman
+57. 124.00-125.54 | yang belum ditulis. | highlight: belum ditulis.
+58. 125.54-127.24 | Versi kamu yang lebih tenang,
+59. 127.24-130.28 | lebih kuat, dan lebih bahagia | highlight: lebih bahagia
+60. 130.28-131.94 | sedang menunggu di sana. | highlight: menunggu
+61. 131.94-133.90 | Jadi bertahanlah. | highlight: bertahanlah.
+62. 133.90-135.32 | Tumbuhlah pelan-pelan. | highlight: Tumbuhlah
+63. 135.32-136.92 | Dan jadilah teman yang baik | highlight: teman yang baik
+64. 136.92-138.46 | untuk dirimu sendiri.
+65. 138.46-141.52 | Peluk dirimu pelan-pelan, ya. | highlight: Peluk dirimu
+The same timings are also in: C:\Users\NAMA-USER\Videos\Konten Self Healing\02 Cuma Kamu yang Membaca Semuanya\Teks Naskah.srt
+
+4) WATERMARK
+- Text "@pelukpelan" with a small rose-pink heart icon (#FF8FB1, about 26 px tall) to the left of the text, 12 px gap.
+- Font: Nunito SemiBold, about 30 px, light letter spacing, color #D9D9E0 at about 55% opacity (heart about 70%).
+- Horizontally centered, vertical center at about y = 1600. Visible for the whole video, no animation. Must not overlap the captions or the character's face or heart.
+
+5) EXPORT (one encode pass)
+Draw the captions and the watermark on top of the joined video in a single ffmpeg pass (pipe frames straight into ffmpeg, show progress as frame X of total). Do not re-render the animation.
+Save as "Cuma Kamu yang Membaca Semuanya - Upload.mp4" (H.264, high quality, AAC audio) in:
+C:\Users\NAMA-USER\Videos\Konten Self Healing\02 Cuma Kamu yang Membaca Semuanya\
+Then check frames at about 4s, 46s, 61s, 96s, 113s and 139s: captions readable, highlights pink, watermark subtle, nothing covering the character's face or heart, and audio in sync with the captions.
